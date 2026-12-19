@@ -101,6 +101,9 @@ log tool arguments, results or keys. Full docs: [proxmint.com/docs/mcp](https://
 
 - [Proxmint](https://proxmint.com)
 - [Pricing](https://proxmint.com/pricing)
+- [Pay as you go: bandwidth that never expires](https://proxmint.com/pay-as-you-go)
+- [Residential proxies](https://proxmint.com/proxies/residential) and [mobile proxies](https://proxmint.com/proxies/mobile)
+- [Pay with crypto](https://proxmint.com/buy-proxies-with-crypto)
 - [Customer API](https://proxmint.com/docs/api)
 - [Targeting and sessions](https://proxmint.com/docs/targeting)
 - [Privacy](https://proxmint.com/privacy)
