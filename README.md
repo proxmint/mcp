@@ -5,6 +5,10 @@ your own residential, datacenter or mobile proxies, from the country you choose.
 balance and the bandwidth left, see daily usage, generate proxy lines for a country or city with sticky sessions,
 and test a connection.
 
+Proxmint sells residential, datacenter and mobile proxies per GB: 3 GB residential $5.40, 5 GB datacenter $4.85,
+1 GB mobile $4.50 (24 December 2026, [current prices](https://proxmint.com/pricing)). One-time packs, no
+subscription, traffic never expires. Pay with crypto, or by card through Telegram.
+
 The server is hosted, so there is nothing to install: `https://proxmint.com/api/mcp` (Streamable HTTP). It is listed
 in the official MCP Registry as `com.proxmint/mcp`.
 
